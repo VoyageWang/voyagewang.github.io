@@ -1,5 +1,35 @@
 [
   {
+    "id": "sage",
+    "image": "assets/publications/sage.png",
+    "title": "SAGE: Skill-Routed Agentic Delegation for Tool-Integrated Visual Reasoning",
+    "abstract": "We present SAGE, a skill-routed agentic delegation framework for tool-integrated visual reasoning. SAGE pairs a small (4B or 9B) orchestrator with a frozen tool-using subagent. The orchestrator can answer directly or delegate an inspection with relevant images and a skill, such as reading small text or locating objects. The subagent runs Python in its own context and returns evidence that the orchestrator uses to answer or plan its next inspection. We train the orchestrator on 8K teacher trajectories with reinforcement learning from an outcome-based verifier. SAGE achieves state-of-the-art results on V* Bench, HR-Bench, VisualProbe, MVToolBench, ChartQAPro, and TIR-Bench, outperforming existing approaches by up to 12.8% with the 9B orchestrator and 27B subagent. Our method demonstrates the effectiveness of delegating tool use to a subagent while maintaining an efficient small orchestrator.",
+    "authors": [
+      {
+        "text": "Yuji Wang*"
+      },
+      {
+        "text": ", Jilin Yu*, Xiaoyu Wang*, Tianrui Zhu, Jiajun Dong, Teng Hu, Yi Liu, Dianhai Yu, Yansong Tang"
+      }
+    ],
+    "venue": "AAAI '27",
+    "venueType": "conference",
+    "tags": [
+      "Visual Reasoning",
+      "Agentic Delegation",
+      "Tool Use",
+      "Skill Routing"
+    ],
+    "link": "https://arxiv.org/abs/2612.11154",
+    "pdfUrl": "https://arxiv.org/pdf/2612.11154",
+    "code": "https://github.com/VoyageWang/SAGE",
+    "citation": "Y. Wang, J. Yu, X. Wang, T. Zhu, J. Dong, T. Hu, Y. Liu, D. Yu, and Y. Tang, \"SAGE: Skill-Routed Agentic Delegation for Tool-Integrated Visual Reasoning,\" in Proc. AAAI Conf. Artif. Intell. (AAAI), 2027.",
+    "authorTag": {
+      "label": "Equal contribution",
+      "type": "cofirst"
+    }
+  },
+  {
     "id": "embed-rl",
     "image": "assets/publications/embed-rl.jpg",
     "title": "Embed-RL: Reinforcement Learning for Reasoning-Driven Multimodal Embeddings",
